@@ -318,3 +318,12 @@ figcaption{font-size:14px;font-weight:600;color:var(--muted);margin-top:12px;tex
 .laws-card img:last-child{right:0;bottom:0;z-index:2}
 .t-laws .next-card{background:#121212;color:#F4F2EC;border-color:#121212}
 .t-laws .next-card span.btn{background:#1A47FF;color:#fff}
+
+/* Case-study summary strip */
+.glance{border-block:1px solid var(--line)}
+.glance .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.glance .wrap>div{padding:28px 28px 30px 0}
+.glance .wrap>div+div{padding-left:28px;border-left:1px solid var(--line)}
+.glance small{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.glance p{margin:0;font-size:16.5px;line-height:1.55}
+@media(max-width:800px){.glance .wrap{grid-template-columns:minmax(0,1fr)}.glance .wrap>div,.glance .wrap>div+div{padding:20px 0;border-left:0}.glance .wrap>div+div{border-top:1px solid var(--line)}}
