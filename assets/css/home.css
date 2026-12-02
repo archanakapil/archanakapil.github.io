@@ -103,3 +103,6 @@ body.home .socials a{color:#121417;border-color:#121417}
 .proj.more .thumb{background:#1A1D23;border:1px dashed #3A3F49}
 .proj.more .thumb span{font-size:56px;font-weight:800;color:#C8F169;margin:0}
 body.home .flows .lead{max-width:560px}
+.h-card dd a{color:#C8F169;text-decoration:none;overflow-wrap:anywhere}
+body.home .contact .big-mail{margin-top:22px;font-size:clamp(20px,3vw,34px);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}
+body.home .contact .big-mail a{color:#121417;text-decoration:underline;text-underline-offset:6px}
