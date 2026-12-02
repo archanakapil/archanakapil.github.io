@@ -108,3 +108,24 @@ body.home .contact .btn{background:var(--accent)!important;color:#fff!important;
 body.home .contact .btn+.btn{background:transparent!important;color:var(--paper)!important;border:1.5px solid #4A443B!important}
 body.home .site-footer{color:#A89F90}
 body.home .socials a{color:var(--paper);border-color:#4A443B}
+
+/* AI workflow + skills */
+.ai-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.ai-steps li{padding:28px 24px 32px 0;display:flex;flex-direction:column;gap:10px}
+.ai-steps li+li{padding-left:24px;border-left:1px solid var(--line)}
+.ai-steps i{font-style:normal;font-size:13px;font-weight:700;color:var(--accent)}
+.ai-steps b{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:26px;letter-spacing:-.01em}
+.ai-steps p{margin:0;color:var(--muted);font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:12.5px;font-weight:700;border:1px solid var(--line);background:#FBF8F2;border-radius:999px;padding:4px 11px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.skills>div{background:#FBF8F2;border:1px solid var(--line);border-radius:20px;padding:24px}
+.skills>div:nth-child(3){background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.skills small{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.skills>div:nth-child(3) small{color:#F08A66}
+.skills ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15.5px}
+.skills li{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.skills li:last-child{border:0;padding:0}
+.skills>div:nth-child(3) li{border-color:#34302A}
+@media(max-width:1020px){.ai-steps,.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-steps li,.ai-steps li+li{padding:24px 18px 28px 0;border-left:0;border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.ai-steps,.skills{grid-template-columns:minmax(0,1fr)}}
