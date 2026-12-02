@@ -3,7 +3,7 @@
   --bg:#FFFFFF;--fg:#1A1A2E;--muted:#5A5A6E;--accent:#6D28D9;--accent-ink:#FFFFFF;
   --card:#FFFFFF;--soft:#F4F1FC;--line:#ECE8F6;--frame:#FFFFFF;
   --radius:24px;--max:1180px;
-  --font:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --font:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   --display:var(--font);
 }
 *{box-sizing:border-box}
@@ -151,7 +151,7 @@ figcaption{font-size:14px;font-weight:600;color:var(--muted);margin-top:12px;tex
 .cs{background:var(--bg);color:var(--fg)}
 .cs .site-header{border-color:var(--line)}
 .back{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;min-height:44px}
-.cs-hero{text-align:center;padding:64px 0 0}
+.cs-hero{text-align:center;padding:64px 24px 0}
 .cs-hero h1{font-size:clamp(46px,7vw,92px);font-weight:800;margin:18px 0 14px}
 .cs-hero .lead{margin:0 auto}
 .tagline{font-size:24px;color:var(--accent);margin-bottom:16px}
@@ -277,8 +277,8 @@ figcaption{font-size:14px;font-weight:600;color:var(--muted);margin-top:12px;tex
 
 /* Laws of UX */
 .t-laws{--bg:#F4F2EC;--fg:#121212;--muted:#4D4B45;--accent:#1A47FF;--accent-ink:#fff;--card:#FFFFFF;--line:#DEDAD0;--frame:#FFFFFF;--soft:#ECE9E1;--pink:#E5136B}
-.t-laws .cs-hero h1{font-family:'Bebas Neue','Plus Jakarta Sans',sans-serif;font-weight:400;font-size:clamp(64px,11vw,148px);line-height:.9;letter-spacing:.5px}
-.t-laws h2,.law h2{font-family:'Bebas Neue','Plus Jakarta Sans',sans-serif;font-weight:400;letter-spacing:.5px}
+.t-laws .cs-hero h1{font-family:'Bebas Neue','Inter',sans-serif;font-weight:400;font-size:clamp(64px,11vw,148px);line-height:.9;letter-spacing:.5px}
+.t-laws h2,.law h2{font-family:'Bebas Neue','Inter',sans-serif;font-weight:400;letter-spacing:.5px}
 .t-laws .h2,.t-laws .overview h2{font-size:clamp(40px,5vw,60px);line-height:1}
 .laws-cover img,.law-frame img{width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -36px rgba(0,0,0,.45);cursor:zoom-in}
 .laws-index{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
@@ -327,3 +327,9 @@ figcaption{font-size:14px;font-weight:600;color:var(--muted);margin-top:12px;tex
 .glance small{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
 .glance p{margin:0;font-size:16.5px;line-height:1.55}
 @media(max-width:800px){.glance .wrap{grid-template-columns:minmax(0,1fr)}.glance .wrap>div,.glance .wrap>div+div{padding:20px 0;border-left:0}.glance .wrap>div+div{border-top:1px solid var(--line)}}
+
+.tap-hint{text-align:center;font-size:14px;margin:14px 0 0}
+.t-waptoz .next-card .eyebrow,.t-laws .next-card .eyebrow{color:#9FE0B4}
+.t-waptoz .next-card .muted,.t-laws .next-card .muted,.t-waptoz .next-card span:not(.btn),.t-laws .next-card span:not(.btn){color:#D8DAE6}
+.meta b{line-height:1.35}
+@media(max-width:560px){.glance .wrap{padding-left:24px;padding-right:24px}.scroller{height:560px}}
