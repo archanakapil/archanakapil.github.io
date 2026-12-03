@@ -198,3 +198,20 @@ body.home .pill a.soc:hover{background:var(--ink);color:var(--paper);border-colo
  .pill .side .btn-white{flex:1;order:-1}
 }
 @media(max-width:480px){.pill{height:60px}.pill .brand{font-size:15px}}
+
+/* ---- Header v3: balanced sizes, no new elements ---- */
+.pill{height:60px;padding:0 10px 0 12px;gap:12px}
+.pill .brand{gap:10px;font-size:15.5px;font-weight:700}
+.pill .brand img{width:38px;height:38px}
+.pill .nav .links a,.pill .ext{font-size:15px;font-weight:600;line-height:1;padding:10px 14px;border-radius:999px;color:var(--ink);text-decoration:none}
+.pill .side{gap:4px}
+.pill .ext:hover{background:var(--soft);color:var(--ink)}
+.pill .side .btn-white{height:40px;min-height:40px;padding:0 20px;font-size:15px;font-weight:700;margin-left:8px;line-height:1}
+.pill .side::before{content:"";width:1px;height:20px;background:var(--line);margin-right:8px}
+@media(max-width:1040px){
+ .pill .side::before{display:none}
+ .pill .ext{padding:13px 14px;font-size:16px;border-radius:14px}
+ .pill .side{flex-wrap:wrap;gap:2px;padding-top:12px;justify-content:flex-start}
+ .pill .side .btn-white{order:3;flex:1 0 100%;margin:10px 0 0;height:46px;font-size:16px}
+}
+@media(max-width:480px){.pill{height:58px}.pill .brand img{width:36px;height:36px}}
