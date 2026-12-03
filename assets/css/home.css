@@ -174,3 +174,27 @@ body.home .brand-banner:hover{color:var(--paper)}
 .brand-banner b{font-size:clamp(28px,3.6vw,44px);font-weight:700;letter-spacing:-.035em;line-height:1.05}
 .brand-banner p{margin:8px 0 0;color:#C9C2B5;max-width:520px}
 .brand-banner .btn-white{background:var(--paper);color:var(--ink)}
+
+/* ---- Header v2: fixed-height bar, nothing overflows ---- */
+.pill{height:64px;padding:0 10px 0 14px;gap:16px;flex-wrap:nowrap;box-shadow:0 10px 30px -22px rgba(21,18,14,.4)}
+.pill .brand{flex:none;white-space:nowrap;font-size:16px}
+.pill .nav{flex:1 1 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;min-width:0}
+.pill .links{display:flex;align-items:center;gap:2px;margin:0 auto}
+.pill .nav a{white-space:nowrap}
+.pill .nav .links a{padding:9px 14px;border-radius:999px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;transition:background .2s}
+.pill .nav .links a:hover{background:var(--soft);color:var(--ink)}
+.pill .side{display:flex;align-items:center;gap:8px;flex:none}
+.pill .soc{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:#FBF8F2;transition:background .2s,color .2s,border-color .2s}
+body.home .pill a.soc:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pill .side .btn-white{min-height:40px;height:40px;padding:0 20px;font-size:14.5px}
+.pill .menu-btn{width:44px;height:44px;margin-left:auto}
+@media(max-width:1040px){
+ .pill .menu-btn{display:grid;place-items:center}
+ .pill .nav{display:none;position:absolute;left:0;right:0;top:calc(100% + 10px);flex-direction:column;align-items:stretch;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:14px;box-shadow:0 30px 50px -28px rgba(21,18,14,.45);margin:0}
+ .pill .nav.open{display:flex}
+ .pill .links{flex-direction:column;align-items:stretch;margin:0;gap:2px}
+ .pill .nav .links a{padding:13px 14px;text-align:left;font-size:16px;border-radius:14px}
+ .pill .side{justify-content:space-between;padding-top:12px;border-top:1px solid var(--line)}
+ .pill .side .btn-white{flex:1;order:-1}
+}
+@media(max-width:480px){.pill{height:60px}.pill .brand{font-size:15px}}
